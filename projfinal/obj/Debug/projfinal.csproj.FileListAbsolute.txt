@@ -1,0 +1,7 @@
+C:\Users\Pichau\source\repos\projfinal\projfinal\bin\Debug\projfinal.exe.config
+C:\Users\Pichau\source\repos\projfinal\projfinal\bin\Debug\projfinal.exe
+C:\Users\Pichau\source\repos\projfinal\projfinal\bin\Debug\projfinal.pdb
+C:\Users\Pichau\source\repos\projfinal\projfinal\obj\Debug\projfinal.csproj.AssemblyReference.cache
+C:\Users\Pichau\source\repos\projfinal\projfinal\obj\Debug\projfinal.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\source\repos\projfinal\projfinal\obj\Debug\projfinal.exe
+C:\Users\Pichau\source\repos\projfinal\projfinal\obj\Debug\projfinal.pdb
